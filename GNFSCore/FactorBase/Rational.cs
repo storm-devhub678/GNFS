@@ -10,9 +10,12 @@ namespace GNFSCore.FactorBase
 {
 	public class Rational
 	{
-		public Rational(int bound)
+		public Rational(BigInteger polynomialBase, int bound)
 		{
+			// m
 			// array of (p, p mod m) up to bound
+
+
 		}
 	}
 }
